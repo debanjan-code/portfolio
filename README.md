@@ -45,7 +45,7 @@ Personal-Portfolio/
 
 ## 📬 Contact
 
-- **Email:** [dasdebanjan2310@gmail.com](mailto:dasdebanjan2310@gmail.com)
+- **Email:** <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dasdebanjan2310@gmail.com">dasdebanjan2310@gmail.com</a>
 - **GitHub:** [@debanjan-code](https://github.com/debanjan-code)
 
 ---
