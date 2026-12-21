@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,16 +6,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Personal portfolio showcasing data analytics, machine learning, and software projects.">
   <title>Debanjan Das | Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#home">portfolio<span>.</span></a>
+
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -26,113 +32,299 @@
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
     <section class="hero container" id="home">
+
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> OPEN TO INTERNSHIP OPPORTUNITIES</p>
-        <h1>Turning data into<br><span class="gradient-text">meaningful insights.</span></h1>
-        <p class="hero-intro">Hi, I'm <strong>Debanjan Das</strong> — a B.Tech student and aspiring Data Analyst with an interest in machine learning, problem-solving, and building useful technology.</p>
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          OPEN TO INTERNSHIP OPPORTUNITIES
+        </p>
+
+        <h1>
+          Turning data into<br>
+          <span class="gradient-text">meaningful insights.</span>
+        </h1>
+
+        <p class="hero-intro">
+          Hi, I'm <strong>Debanjan Das</strong> — a B.Tech student and aspiring Data Analyst with an interest in machine learning, problem-solving, and building useful technology.
+        </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
-          <a class="button button-secondary" href="resume.pdf" download>Download resume ↓</a>
+          <a class="button button-primary" href="#projects">
+            Explore my work <span>↘</span>
+          </a>
+
+          <a class="button button-secondary" href="resume.pdf" download>
+            Download resume ↓
+          </a>
         </div>
+
         <div class="hero-meta">
-          <span>DATA ANALYTICS</span><i></i><span>MACHINE LEARNING</span><i></i><span>DEVELOPMENT</span>
+          <span>DATA ANALYTICS</span>
+          <i></i>
+          <span>MACHINE LEARNING</span>
+          <i></i>
+          <span>DEVELOPMENT</span>
         </div>
       </div>
-      <div class="hero-art" aria-label="Decorative data visualization">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="art-card">
-          <div class="art-top"><span>INSIGHT / 001</span><span class="art-live">● LIVE</span></div>
-          <div class="chart-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
-          <div class="art-bottom"><span>DATA → DECISIONS</span><strong>∞</strong></div>
-        </div>
-        <span class="floating-tag tag-top">Python&nbsp; • &nbsp;SQL</span>
-        <span class="floating-tag tag-bottom">Curiosity is the starting point.</span>
+
+      <!-- PROFILE PHOTO -->
+      <div class="hero-photo">
+        <img
+          src="images/profile.jpg"
+          alt="Portrait of Debanjan Das"
+          onerror="this.style.display='none';"
+        >
       </div>
+
     </section>
 
+    <!-- ABOUT SECTION -->
     <section class="section about-section" id="about">
       <div class="container about-grid">
-        <div><p class="section-kicker">01 / ABOUT ME</p><h2>Curious by nature.<br><span class="muted">Driven by data.</span></h2></div>
-        <div class="about-text">
-          <p>I'm an engineering student who enjoys exploring how data can explain real-world problems. I work across data analysis and machine learning, and I like taking projects from raw datasets and early ideas to clear, practical outcomes.</p>
-          <p>I'm currently strengthening my analytical and technical skills while building projects that help me learn by doing.</p>
-          <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
+
+        <div>
+          <p class="section-kicker">01 / ABOUT ME</p>
+          <h2>
+            Curious by nature.<br>
+            <span class="muted">Driven by data.</span>
+          </h2>
         </div>
+
+        <div class="about-text">
+          <p>
+            I'm an engineering student who enjoys exploring how data can explain real-world problems. I work across data analysis and machine learning, and I like taking projects from raw datasets and early ideas to clear, practical outcomes.
+          </p>
+
+          <p>
+            I'm currently strengthening my analytical and technical skills while building projects that help me learn by doing.
+          </p>
+
+          <a class="text-link" href="#contact">
+            Let's connect <span>↗</span>
+          </a>
+        </div>
+
       </div>
     </section>
 
+    <!-- SKILLS SECTION -->
     <section class="section container" id="skills">
+
       <p class="section-kicker">02 / TOOLKIT</p>
-      <div class="section-heading"><h2>Skills & technologies</h2><p>Tools I use to explore, analyse, and build.</p></div>
-      <div class="skills-grid">
-        <article class="skill-card"><span class="skill-icon">⌘</span><h3>Programming</h3><p>Python · Java · C++ · HTML5 · CSS3</p></article>
-        <article class="skill-card"><span class="skill-icon">▥</span><h3>Data & analytics</h3><p>Data cleaning · EDA · Visualization · SQL</p></article>
-        <article class="skill-card"><span class="skill-icon">◈</span><h3>Machine learning</h3><p>Scikit-learn · Classification · Model evaluation · ANN</p></article>
-        <article class="skill-card"><span class="skill-icon">✳</span><h3>Tools</h3><p>Jupyter Notebook · Git · GitHub · Flask</p></article>
+
+      <div class="section-heading">
+        <h2>Skills & technologies</h2>
+        <p>Tools I use to explore, analyse, and build.</p>
       </div>
-      <p class="small-note">Edit this list to match the tools and proficiency levels you want to highlight.</p>
+
+      <div class="skills-grid">
+
+        <article class="skill-card">
+          <span class="skill-icon">⌘</span>
+          <h3>Programming</h3>
+          <p>Python · Java · C++ · HTML5 · CSS3</p>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-icon">▥</span>
+          <h3>Data & analytics</h3>
+          <p>Data cleaning · EDA · Visualization · SQL</p>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-icon">◈</span>
+          <h3>Machine learning</h3>
+          <p>Scikit-learn · Classification · Model evaluation · ANN</p>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-icon">✳</span>
+          <h3>Tools</h3>
+          <p>Jupyter Notebook · Git · GitHub · Flask</p>
+        </article>
+
+      </div>
+
+      <p class="small-note">
+        Edit this list to match the tools and proficiency levels you want to highlight.
+      </p>
+
     </section>
 
+    <!-- PROJECTS SECTION -->
     <section class="section projects-section" id="projects">
       <div class="container">
+
         <p class="section-kicker">03 / SELECTED WORK</p>
-        <div class="section-heading"><h2>Projects that make<br><span class="muted">ideas tangible.</span></h2><p>A selection of academic and personal work.</p></div>
+
+        <div class="section-heading">
+          <h2>
+            Projects that make<br>
+            <span class="muted">ideas tangible.</span>
+          </h2>
+          <p>A selection of academic and personal work.</p>
+        </div>
+
         <div class="project-list">
+
           <article class="project-card">
             <div class="project-number">01</div>
-            <div class="project-content"><div class="project-tags"><span>COMPUTER VISION</span><span>PYTHON</span></div><h3>Face Recognition Attendance System</h3><p>An attendance management system that uses facial recognition to identify registered individuals and automate attendance recording.</p><div class="project-foot"><span>Python · OpenCV · Flask</span><a href="https://github.com/debanjan-code/Face-Recognition-Attendance-System" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span>COMPUTER VISION</span>
+                <span>PYTHON</span>
+              </div>
+              <h3>Face Recognition Attendance System</h3>
+              <p>An attendance management system that uses facial recognition to identify registered individuals and automate attendance recording.</p>
+              <div class="project-foot">
+                <span>Python · OpenCV · Flask</span>
+                <a href="https://github.com/debanjan-code/Face-Recognition-Attendance-System" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
           </article>
+
           <article class="project-card">
             <div class="project-number">02</div>
-            <div class="project-content"><div class="project-tags"><span>DATA SCIENCE</span><span>CLASSIFICATION</span></div><h3>Credit Card Fraud Detection</h3><p>A machine learning project that analyses transaction data, addresses class imbalance, and predicts potentially fraudulent transactions.</p><div class="project-foot"><span>Python · Scikit-learn · Imbalanced-learn</span><a href="https://github.com/debanjan-code/Credit-Card-Fraud_Detection.git" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span>DATA SCIENCE</span>
+                <span>CLASSIFICATION</span>
+              </div>
+              <h3>Credit Card Fraud Detection</h3>
+              <p>A machine learning project that analyses transaction data, addresses class imbalance, and predicts potentially fraudulent transactions.</p>
+              <div class="project-foot">
+                <span>Python · Scikit-learn · Imbalanced-learn</span>
+                <a href="https://github.com/debanjan-code/Credit-Card-Fraud_Detection.git" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
           </article>
+
           <article class="project-card">
             <div class="project-number">03</div>
-            <div class="project-content"><div class="project-tags"><span>DEEP LEARNING</span><span>ACADEMIC PROJECT</span></div><h3>Plant Pollination Success Rate Prediction</h3><p>A predictive modelling project exploring environmental and plant-related factors associated with pollination success, with experiments across multiple ML/DL algorithms.</p><div class="project-foot"><span>Python · Pandas · Scikit-learn · ANN</span><a href="#contact">Project details ↗</a></div></div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span>DEEP LEARNING</span>
+                <span>ACADEMIC PROJECT</span>
+              </div>
+              <h3>Plant Pollination Success Rate Prediction</h3>
+              <p>A predictive modelling project exploring environmental and plant-related factors associated with pollination success, with experiments across multiple ML/DL algorithms.</p>
+              <div class="project-foot">
+                <span>Python · Pandas · Scikit-learn · ANN</span>
+                <a href="#contact">Project details ↗</a>
+              </div>
+            </div>
           </article>
+
           <article class="project-card">
             <div class="project-number">04</div>
-            <div class="project-content"><div class="project-tags"><span>SMART MOBILITY</span><span>COMPUTER VISION</span></div><h3>Intelligent Parking Space Detection & Availability System</h3><p>A smart parking concept focused on detecting parking-space occupancy and communicating real-time availability to reduce the time spent searching for a space.</p><div class="project-foot"><span>Computer Vision · Smart Mobility</span><a href="#contact">Project details ↗</a></div></div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span>SMART MOBILITY</span>
+                <span>COMPUTER VISION</span>
+              </div>
+              <h3>Intelligent Parking Space Detection & Availability System</h3>
+              <p>A smart parking concept focused on detecting parking-space occupancy and communicating real-time availability to reduce the time spent searching for a space.</p>
+              <div class="project-foot">
+                <span>Computer Vision · Smart Mobility</span>
+                <a href="#contact">Project details ↗</a>
+              </div>
+            </div>
           </article>
+
         </div>
       </div>
     </section>
 
+    <!-- RESUME SECTION -->
     <section class="resume-band">
       <div class="container resume-inner">
-        <div><p class="section-kicker">04 / RESUME</p><h2>Want the full picture?</h2><p>Download my resume for my education, skills, and project details.</p></div>
-        <a class="button button-light" href="resume.pdf" download>Download resume <span>↓</span></a>
+
+        <div>
+          <p class="section-kicker">04 / RESUME</p>
+          <h2>Want the full picture?</h2>
+          <p>Download my resume for my education, skills, and project details.</p>
+        </div>
+
+        <a class="button button-light" href="resume.pdf" download>
+          Download resume <span>↓</span>
+        </a>
+
       </div>
     </section>
 
+    <!-- CONTACT SECTION -->
     <section class="section container contact-section" id="contact">
+
       <p class="section-kicker">05 / GET IN TOUCH</p>
+
       <div class="contact-grid">
-        <div><h2>Have an opportunity<br><span class="muted">or an idea?</span></h2><p class="contact-intro">I'm always open to connecting with people working on interesting problems.</p></div>
+
+        <div>
+          <h2>
+            Have an opportunity<br>
+            <span class="muted">or an idea?</span>
+          </h2>
+
+          <p class="contact-intro">
+            I'm always open to connecting with people working on interesting problems.
+          </p>
+        </div>
+
         <div class="contact-links">
-          <a href="mailto:dasdebanjan2310@gmail.com"><span>Email</span><strong>dasdebanjan2310@gmail.com ↗</strong></a>
-          <a href="https://www.linkedin.com/in/debanjan-das-20ab58413" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Connect with me ↗</strong></a>
-          <a href="https://github.com/debanjan-code" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>Explore my repositories ↗</strong></a>
+
+          <a href="mailto:dasdebanjan2310@gmail.com">
+            <span>Email</span>
+            <strong>dasdebanjan2310@gmail.com ↗</strong>
+          </a>
+
+          <a href="https://www.linkedin.com/in/debanjan-das-20ab58413" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <strong>Connect with me ↗</strong>
+          </a>
+
+          <a href="https://github.com/debanjan-code" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <strong>Explore my repositories ↗</strong>
+          </a>
+
         </div>
       </div>
     </section>
+
   </main>
 
-  <footer class="footer"><div class="container"><a class="brand" href="#home">portfolio<span>.</span></a><p>Designed & built with HTML5 and CSS3 · <span id="year">2026</span></p><a href="#home">Back to top ↑</a></div></footer>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <a class="brand" href="#home">portfolio<span>.</span></a>
+      <p>Designed & built with HTML5 and CSS3 · <span id="year">2026</span></p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
   <script>
     const toggle = document.querySelector('.menu-toggle');
     const links = document.querySelector('.nav-links');
+
     toggle.addEventListener('click', () => {
       const isOpen = links.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(isOpen));
       toggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
     });
-    document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => {
-      links.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-    }));
+
+    document.querySelectorAll('.nav-links a').forEach(link =>
+      link.addEventListener('click', () => {
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      })
+    );
+
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+
 </body>
 </html>
+```
