@@ -1,7 +1,7 @@
 Debanjan Das | Personal Portfolio
 
 Welcome to the repository for my personal portfolio website, built to showcase my projects, analytical skills, and resume.
-🔗 Live Website: [Visit My Website](debanjan-code.github.io/portfolio)
+🔗 Live Website: Visit My Website
 
 ✨ Overview
 
